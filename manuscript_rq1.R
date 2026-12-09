@@ -31,7 +31,6 @@ source_folder <- rstudioapi::selectDirectory(caption = "Select source folder")
 if (is.na(source_folder)) stop("No folder selected — please re-run and choose a folder.")
 setwd(source_folder)
 
-
 #Creating directories within the current working directory
 dir.create("Figures")
 dir.create("Figures/Enrichment")
